@@ -1,0 +1,29 @@
+{
+  "name": "AvatarPoseMaker",
+  "id": "com.mi-0698.avatarposemaker",
+  "url": "https://mi-0698.github.io/avatarposemaker/index.json",
+  "author": "mi00",
+  "packages": {
+    "com.mi-0698.avatarposemaker": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.mi-0698.avatarposemaker",
+          "version": "1.0.0",
+          "displayName": "AvatarPoseMaker",
+          "description": "",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "mi00",
+            "url": "https://github.com/mi-0698"
+          },
+          "keywords": [],
+          "dependencies": {},
+          "vpmDependencies": {},
+          "url": "https://github.com/mi-0698/avatarposemaker/releases/download/v1.0.0/com.mi-0698.avatarposemaker-1.0.0.zip",
+          "zipSHA256": "6d49c35f251db932733dbcbff7d8b514f0b73e790c7de212d1fa4fc048000c40"
+        }
+      }
+    }
+  }
+}
