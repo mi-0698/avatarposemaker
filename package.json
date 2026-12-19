@@ -1,8 +1,8 @@
 {
   "name": "com.mi-0698.avatarposemaker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "AvatarPoseMaker",
-  "description": "",
+  "description": "アバターのポーズや表情などを作れます",
   "unity": "2022.3",
   "license": "MIT",
   "author": {

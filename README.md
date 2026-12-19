@@ -1,6 +1,6 @@
 # AvatarPoseMaker
 
-Unity / VRChat tool package.
+アバターのポーズや表情などを作れます
 
 ## Package Info
 - **Package Name**: `com.mi-0698.avatarposemaker`
